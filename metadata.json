@@ -1,0 +1,6 @@
+{
+  "name": "Pendataan Anggota PSHT Ranting Ngantru",
+  "description": "Aplikasi manajemen data anggota PSHT Ranting Ngantru dengan fitur CRUD, pencarian, dan pemfilteran data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
